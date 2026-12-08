@@ -5,7 +5,7 @@ using namespace std;
 
 // BRUTE FORCE --------------------------------------------------------------
 
-vector<vector<int>> row_update(int j, vector<vector<int>> &source, int r) {
+void row_update(int j, vector<vector<int>> &source, int r) {
 
     for(int k = 0; k < r; k++) {
 
@@ -17,11 +17,9 @@ vector<vector<int>> row_update(int j, vector<vector<int>> &source, int r) {
 
     }
 
-    return source;
-
 }
 
-vector<vector<int>> col_update(int i, vector<vector<int>> &source, int c) {
+void col_update(int i, vector<vector<int>> &source, int c) {
 
     for(int l = 0; l < c; l++) {
 
@@ -32,9 +30,7 @@ vector<vector<int>> col_update(int i, vector<vector<int>> &source, int c) {
         }
 
     }
-
-    return source;
-
+    
 }
 
 // --------------------------------------------------------------------------
