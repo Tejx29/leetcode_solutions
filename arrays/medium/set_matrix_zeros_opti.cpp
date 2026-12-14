@@ -63,7 +63,7 @@ void setZeros(vector<vector<int>> &matrix, int &r, int &c) {
 
         for(int j = 0; j < c; j++) {
 
-            matrix[0][j] == 0;
+            matrix[0][j] = 0;
 
         }
 
@@ -75,7 +75,7 @@ void setZeros(vector<vector<int>> &matrix, int &r, int &c) {
 
         for(int i = 0; i < r; i++) {
 
-            matrix[i][0] == 0;
+            matrix[i][0] = 0;
 
         }
 
