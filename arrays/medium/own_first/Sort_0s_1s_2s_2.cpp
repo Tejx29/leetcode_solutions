@@ -32,6 +32,7 @@ int main () {
     int last = n - 1;
 
     for(int i = 0; i <= last; i++) {
+            
         cout << "--" << endl;
         cout << "start of for loop i: " << i << endl;
         cout << "pos: " << pos << endl;
@@ -161,11 +162,19 @@ int main () {
         
         else {
             
+            // if((arr[i] == arr[last]) && (i == last - 1) && (arr[i] == arr[last] == 2)) {
+
+            //     break;
+
+            // }
+
             if(arr[last] == 2) {
 
                 last--;
 
-            }
+                if(i > last) break;
+
+            }           
 
             if(arr[i] == 2 && arr[last] != 2 && arr[last] == 1) {
                 cout << endl;
@@ -187,6 +196,8 @@ int main () {
             else if(arr[i] == 2 && arr[last] == 2) {
 
                 last--;
+
+                if(i > last) break;
 
             }
 
@@ -222,18 +233,39 @@ int main () {
 
             if(arr[i] == 2) {
 
-                if(arr[last] == 0) {
+                if(arr[last] == 2) {
+                    
+                    last--;
+
+                }
+
+                else if(arr[last] == 0) {
 
                     swap(arr[i], arr[last]);
                     last--;
 
                 }
 
-                else if(arr[last] == 2) {
+                else if(arr[last] == 1) {
 
+                    swap(arr[i], arr[last]);
                     last--;
 
                 }
+
+            }
+
+            if(arr[i] == 2 && arr[last] == 0) {
+
+                swap(arr[i], arr[last]);
+                last--;
+
+            }
+
+            if(arr[i] == 2 && arr[last] == 1) {
+
+                swap(arr[i], arr[last]);
+                last--;
 
             }
 
@@ -249,7 +281,7 @@ int main () {
                     continue;
 
                 }
-                
+
                 swap(arr[i], arr[pos]);
                 cout << "pos3: " << pos << endl;
 
@@ -260,6 +292,30 @@ int main () {
                 // }
 
                 pos++;
+
+                if(arr[i] == 2) {
+
+                    if(arr[last] == 2) {
+                        
+                        last--;
+
+                    }
+
+                    if(arr[last] == 0) {
+
+                        swap(arr[i], arr[last]);
+                        last--;
+
+                    }
+
+                    if(arr[last] == 1) {
+
+                        swap(arr[i], arr[last]);
+                        last--;
+
+                    }
+
+                }
             }
 
             if(i == 0 && arr[i] == 1) {
@@ -304,6 +360,9 @@ int main () {
                 // pos++;
                 continue;
             }
+
+            
+
         }
     
         for(int i = 0; i < n; i++) {
