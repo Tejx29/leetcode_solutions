@@ -33,6 +33,16 @@ int main () {
 
     for(int i = 0; i <= last; i++) {
 
+        cout << endl << "---" << endl;
+
+        for(int i = 0; i < n; i++) {
+
+            cout << arr[i];
+
+        }
+
+        cout << endl << "---" << endl;
+
         if(n == 1) {
 
             cout << arr[i];
@@ -170,7 +180,7 @@ int main () {
 
                 last--;
 
-                if(i > last) break;
+                if(i >= last) break;
 
             }
 
